@@ -127,10 +127,19 @@ const Home = () => {
                 <p className="text08">
                   <br></br>
                   <span className="text10">
-                    Inspired by his love for different styles of music, Alex has
-                    created a unique global sound. He has worked with Warner
-                    Brothers, Universal Music Group, EMI and Cirque du Soleil.
-                    His collaborations have been nominated for Grammys.
+                    Alex Plays is a composer, producer and performer who treats sound as a place you can step into. Inspired by a deep love of many musical styles, he has created a global sound that moves freely between them.
+                    <br />
+                    <br />
+                    His palette is wide: the pulse of EDM and House, the drive of Rock and Pop, the conversation of Jazz, the open skies of New Age and World Music, and the sweep of the orchestra. From a single melody to a full symphonic score, from the studio to the screen and the stage, he shapes each piece with a composer’s imagination and an engineer’s ear.
+                    <br />
+                    <br />
+                    That journey has brought him into collaboration with Universal Music, Cirque du Soleil, Franco Dragone, A.R. Rahman and Joe Cocker. His work with the legendary Japanese artist Kitaro earned a Grammy nomination. On stage, he has performed alongside acclaimed artists, including the Grammy-winning Pacific Mambo Orchestra.
+                    <br />
+                    <br />
+                    His compositions and productions have travelled through radio, television and international catalogues and labels, including Universal Music, EMI, Warner Chappell and Domo Records.
+                    <br />
+                    <br />
+                    Whatever the style, the aim is the same: music that stirs something, stays with you and sets you free. This is music for you.
                   </span>
                 </p>
               </div>
