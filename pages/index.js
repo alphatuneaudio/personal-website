@@ -9,7 +9,6 @@ import OutlineGrayButton from "../components/outline-gray-button";
 import OutlineBlackButton from "../components/outline-black-button";
 import ListItem from "../components/list-item";
 import Footer from "../components/footer";
-import { TwitterTimelineEmbed } from "react-twitter-embed";
 
 const Home = () => {
   return (
@@ -222,11 +221,14 @@ const Home = () => {
               </section>
               <section className="contaier">
                 <div style={{ width: "100%", padding: "0" }}>
-                  <TwitterTimelineEmbed
-                    sourceType="profile"
-                    screenName="alexplaysmusic"
-                    options={{ height: "860px", width: "100%" }}
-                  />
+                  <a
+                    href="https://twitter.com/alexplaysmusic"
+                    target="_blank"
+                    rel="noreferrer noopener"
+                    style={{ display: "block", textAlign: "center" }}
+                  >
+                    Follow Alex Plays on X
+                  </a>
                 </div>
               </section>
               {/* <Footer></Footer> */}
