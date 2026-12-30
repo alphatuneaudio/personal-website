@@ -9,17 +9,17 @@ const HeaderFull = () => {
       <div className="header">
         <nav className="nav">
           <div className="container">
-            <Link href="/">
+            <Link href="/" legacyBehavior>
               <a className="link large">Soft UI Design System</a>
             </Link>
             <div className="menu">
-              <Link href="/">
+              <Link href="/" legacyBehavior>
                 <a className="link1 large">Home</a>
               </Link>
-              <Link href="/profile">
+              <Link href="/profile" legacyBehavior>
                 <a className="link2 large">Profile</a>
               </Link>
-              <Link href="/coming-soon">
+              <Link href="/coming-soon" legacyBehavior>
                 <a className="link3 large">Coming Soon</a>
               </Link>
             </div>

@@ -1,25 +1,30 @@
 {
   "name": "soft-ui-pro",
-  "version": "1.0.0", 
+  "version": "1.0.0",
   "description": "A next project generated based on a UIDL document",
   "main": "index.js",
   "engines": {
-  "node": "14.x"
-},
+    "node": "24.x"
+  },
   "scripts": {
     "dev": "next",
     "build": "next build",
-    "start": "next start",
-    "export": "next export"
+    "start": "next start"
   },
   "author": "TeleportHQ",
   "license": "MIT",
   "dependencies": {
-    "next": "^10.2.0",
-    "prop-types": "15.7.2",
-    "react": "^17.0.2",
-    "react-dom": "^17.0.2",
+    "@babel/runtime": "^7.28.4",
+    "next": "16.5.2",
+    "prop-types": "15.8.1",
+    "react": "19.3.1",
+    "react-dom": "19.3.1",
     "react-twitter-embed": "^3.0.3"
   },
-  "devDependencies": {}
+  "overrides": {
+    "react-twitter-embed": {
+      "react": "$react",
+      "react-dom": "$react-dom"
+    }
+  }
 }

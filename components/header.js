@@ -7,11 +7,11 @@ const Header = () => {
       <div className="header">
         <nav className="nav">
           <div className="container">
-            <Link href="/">
+            <Link href="/" legacyBehavior>
               <a className="link">AlexPlays.com</a>
             </Link>
             <div className="menu">
-              <Link href="/">
+              <Link href="/" legacyBehavior>
                 <a className="link1 large">About</a>
               </Link>
               <span className="text large">
