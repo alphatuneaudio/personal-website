@@ -1,3 +1,5 @@
+import MusicSection from "../components/MusicSection";
+import CoverPhoto from "../components/CoverPhoto";
 import React from "react";
 import Head from "next/head";
 
@@ -94,19 +96,12 @@ const Home = () => {
             </div>
           </div>
         </div>
-        <img
-          alt="image"
-          src="/playground_assets/bangaloreheadshot-1200h.jpeg"
-          className="image03"
-        />
 
-        <div className="container10 for-mobile">
-          <img
-            alt="image"
-            style={{ width: "100%" }}
-            src="/playground_assets/bangaloreheadshot-1200h-mobile.jpg  "
-            className="image04"
-          />
+        <div className="cover">
+          <CoverPhoto />
+        </div>
+        <div style={{ width: "100%" }} name="media" id="media">
+          <MusicSection />
         </div>
         <section className="container07">
           <div className="container08 mobile-padding">
@@ -124,23 +119,7 @@ const Home = () => {
             </span>
           </div>
           <div className="container09">
-            <div className="container10 hide-mobile ">
-              <img
-                alt="image"
-                style={{ width: "100%" }}
-                src="/playground_assets/PhotoShoot2.JPG"
-                className="image04"
-              />
-            </div>
             <div id="bio" className="container11  ">
-              <img
-                alt="image"
-                src="/playground_assets/PhotoShoot1.JPG"
-                className="image05"
-              />
-
-              <br />
-              <br />
 
               <div className="container12">
                 <h3 className="headingTwo">
@@ -173,7 +152,7 @@ const Home = () => {
                   src="/playground_assets/top.svg"
                   className="top-wave-image"
                 />
-                <div name="music" id="music" className="container13">
+                <div className="container13">
                   <div className="container14">
                     <div className="container15">
                       <h2 className="text13 headingOne">Find Your Music</h2>
@@ -242,21 +221,6 @@ const Home = () => {
                 </div>
               </section>
               <section className="contaier">
-                <br />
-                <div style={{ width: "100%" }} name="media" id="media">
-                  <iframe
-                    width="100%"
-                    height="444"
-                    style={{
-                      margin: "auto",
-                    }}
-                    scrolling="no"
-                    frameBorder="no"
-                    src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/users/3525754&auto_play=false&hide_related=false&show_comments=true&show_user=false&show_reposts=false&visual=false"
-                  ></iframe>
-                </div>
-
-                <div className="divider"></div>
                 <div style={{ width: "100%", padding: "0" }}>
                   <TwitterTimelineEmbed
                     sourceType="profile"
@@ -408,7 +372,7 @@ const Home = () => {
             }
             .container07 {
               width: 100%;
-              height: 1329px;
+              height: auto;
               display: flex;
               max-width: 1320px;
               align-items: center;
@@ -704,7 +668,7 @@ const Home = () => {
             }
             .contaier {
               width: 100%;
-              height: 1573px;
+              height: auto;
               display: flex;
               max-width: 1320px;
               align-items: center;
@@ -919,7 +883,24 @@ const Home = () => {
               width: 320px;
               height: 200px;
             }
+            .cover {
+              position: absolute;
+              top: 0;
+              right: 0;
+              width: 50%;
+            }
+            .cover :global(img) {
+              height: 80vh !important;
+              object-fit: contain;
+            }
             @media (max-width: 991px) {
+              .cover {
+                position: static;
+                width: 100%;
+              }
+              .cover :global(img) {
+                height: auto !important;
+              }
               .hero {
                 padding-left: var(--dl-space-space-tripleunit);
                 padding-right: var(--dl-space-space-tripleunit);
@@ -1081,7 +1062,7 @@ const Home = () => {
                 text-align: center;
               }
               .mobile-padding {
-                margin-top: 224px;
+                margin-top: 0;
               }
               .hide-mobile {
                 display: none;
