@@ -355,7 +355,8 @@ const Home = () => {
             .image {
               width: 131px;
               height: 53px;
-              object-fit: cover;
+              object-fit: contain;
+              max-width: 100%;
             }
             .image01 {
               width: 93px;
@@ -423,7 +424,7 @@ const Home = () => {
               width: 100%;
               // display: flex;
               flex-wrap: wrap;
-              margin-top: 1rem;
+              margin-top: clamp(4rem, 8vw, 6rem);
               // align-items: flex-start;
               margin-left: var(--dl-space-space-unitandahalfunit);
               margin-right: var(--dl-space-space-unitandahalfunit);
