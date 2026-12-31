@@ -10,6 +10,7 @@ const ComingSoon = () => {
     <>
       <div className="container">
         <Head>
+          <meta name="robots" content="noindex" />
           <title>ComingSoon - Soft UI Pro</title>
           <meta property="og:title" content="ComingSoon - Soft UI Pro" />
         </Head>

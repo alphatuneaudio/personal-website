@@ -15,8 +15,20 @@ const Home = () => {
     <>
       <div className="container">
         <Head>
-          <title>Alex Plays</title>
-          <meta property="og:title" content="Alex Plays" />
+          <title>Alex Plays | Composer, Producer &amp; Performer</title>
+          <meta name="description" content="Alex Plays is a composer, producer and performer blending EDM, rock, jazz, world and orchestral music. Listen on Spotify, SoundCloud and YouTube." />
+          <link rel="canonical" href="https://alexplays.com/" />
+          <link rel="icon" href="/favicon.ico" />
+          <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+          <meta property="og:type" content="website" />
+          <meta property="og:url" content="https://alexplays.com/" />
+          <meta property="og:title" content="Alex Plays | Composer, Producer &amp; Performer" />
+          <meta property="og:description" content="Alex Plays is a composer, producer and performer blending EDM, rock, jazz, world and orchestral music. Listen on Spotify, SoundCloud and YouTube." />
+          <meta property="og:image" content="https://alexplays.com/og-image.jpg" />
+          <script
+            type="application/ld+json"
+            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Person", "name": "Alex Plays", "url": "https://alexplays.com/", "image": "https://alexplays.com/og-image.jpg", "description": "Alex Plays is a composer, producer and performer blending EDM, rock, jazz, world and orchestral music. Listen on Spotify, SoundCloud and YouTube.", "jobTitle": ["Composer", "Music Producer", "Performer"], "sameAs": ["https://open.spotify.com/artist/3bbvoH6UFHGGbKyhleKNCG", "https://music.apple.com/us/artist/alex-plays/290098984", "https://soundcloud.com/alexplays", "https://www.instagram.com/alexplaysmusic/", "https://twitter.com/alexplaysmusic"]}) }}
+          />
         </Head>
         <Header></Header>
         <div className="hero">

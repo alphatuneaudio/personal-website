@@ -13,6 +13,7 @@ const Profile = () => {
     <>
       <div className="container">
         <Head>
+          <meta name="robots" content="noindex" />
           <title>Profile - Soft UI Pro</title>
           <meta property="og:title" content="Profile - Soft UI Pro" />
         </Head>
