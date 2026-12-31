@@ -156,6 +156,16 @@ const Header = () => {
               display: none;
             }
           }
+          @media (max-width: 767px) {
+            .header {
+              box-sizing: border-box;
+              padding-left: 12px;
+              padding-right: 12px;
+            }
+            .nav {
+              box-sizing: border-box;
+            }
+          }
         `}
       </style>
     </>

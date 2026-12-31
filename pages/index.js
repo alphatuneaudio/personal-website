@@ -1111,6 +1111,12 @@ const Home = () => {
                 height: 48px;
               }
             }
+            @media (max-width: 767px) {
+              .hero {
+                padding-left: 12px;
+                padding-right: 12px;
+              }
+            }
           `}
         </style>
       </div>
