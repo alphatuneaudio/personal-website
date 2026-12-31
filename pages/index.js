@@ -103,22 +103,29 @@ const Home = () => {
           <MusicSection />
         </div>
         <section className="container07">
-          <div className="container08 mobile-padding">
-            <h1 className="text03 headingOne">The Journey</h1>
-            <span className="text04">
-              <span
-                className="text05"
-                style={{ textAlign: "justify !important", display: "flex" }}
-              >
-                As a Producer, Artist and Songwriter, Alex Plays has travelled
-                the world with many global artists from all walks of life. Music
-                is at the center of what can positively change the world. Alex
-                Plays Music that sets you free. He plays music for you.
-              </span>
-            </span>
-          </div>
           <div className="container09">
             <div id="bio" className="container11  ">
+
+              <div className="container12 journey">
+                <h3 className="headingTwo">
+                  <span className="text08">The Journey</span>
+                </h3>
+                <p className="text08">
+                  <br />
+                  <span className="text10">
+                  Some people follow a map. Alex follows a sound. As a Producer, Artist and Songwriter, he has travelled the world with many global artists from all walks of life, listening for the music that lives in each place.
+                  <br />
+                  <br />
+                  Every journey opens a new door: a rhythm heard in passing, a voice that lingers, an instrument with a story to tell. He explores with open ears and a curious heart, gathering colours and textures and weaving them into something new.
+                  <br />
+                  <br />
+                  The magic is in the meeting. When different cultures, players and traditions share one song, distances disappear and something larger begins to breathe.
+                  <br />
+                  <br />
+                  Music is at the center of what can positively change the world. Alex Plays Music that sets you free. He plays music for you. And the next horizon is already calling.
+                  </span>
+                </p>
+              </div>
 
               <div className="container12">
                 <h3 className="headingTwo">
@@ -240,6 +247,12 @@ const Home = () => {
                   </a>
                 </div>
               </section>
+              <img
+                src="/playground_assets/studio-ssl.jpg"
+                alt="Alex Plays at a Solid State Logic mixing console"
+                className="studio-photo"
+                loading="lazy"
+              />
               {/* <Footer></Footer> */}
             </div>
           </div>
@@ -424,7 +437,7 @@ const Home = () => {
               width: 100%;
               // display: flex;
               flex-wrap: wrap;
-              margin-top: clamp(4rem, 8vw, 6rem);
+              margin-top: 0;
               // align-items: flex-start;
               margin-left: var(--dl-space-space-unitandahalfunit);
               margin-right: var(--dl-space-space-unitandahalfunit);
@@ -485,6 +498,17 @@ const Home = () => {
               margin-left: -1.5rem;
               border-radius: var(--dl-radius-radius-radius75);
               margin-bottom: var(--dl-space-space-tripleunit);
+            }
+            .journey {
+              margin-bottom: clamp(3rem, 8vw, 5rem);
+            }
+            .studio-photo {
+              display: block;
+              width: 90%;
+              height: auto;
+              align-self: center;
+              margin: 2rem 0 3rem;
+              border-radius: 12px;
             }
             .container12 {
               width: 90%;

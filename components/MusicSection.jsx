@@ -31,7 +31,7 @@ export default function MusicSection() {
       />
       <iframe
         title="Alex Plays on SoundCloud"
-        height="600"
+        height="352"
         style={frame}
         allow="autoplay"
         src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/users/3525754&auto_play=false&show_comments=true&visual=false"
