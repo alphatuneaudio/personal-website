@@ -162,6 +162,12 @@ const Home = () => {
                   </span>
                 </p>
               </div>
+              <img
+                src="/playground_assets/studio-ssl.jpg"
+                alt="Alex Plays at a Solid State Logic mixing console"
+                className="studio-photo"
+                loading="lazy"
+              />
               <section className="testimonials">
                 <img
                   alt="image"
@@ -259,12 +265,6 @@ const Home = () => {
                   </a>
                 </div>
               </section>
-              <img
-                src="/playground_assets/studio-ssl.jpg"
-                alt="Alex Plays at a Solid State Logic mixing console"
-                className="studio-photo"
-                loading="lazy"
-              />
               {/* <Footer></Footer> */}
             </div>
           </div>
