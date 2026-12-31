@@ -1080,6 +1080,37 @@ const Home = () => {
                 display: none;
               }
             }
+            @media (max-width: 767px) {
+              .container07 {
+                padding-left: 0;
+                padding-right: 0;
+              }
+              .container09 {
+                margin-left: 0;
+                margin-right: 0;
+              }
+              .container11 {
+                width: 100%;
+              }
+              .container12 {
+                width: 100%;
+                box-sizing: border-box;
+                padding: 0 20px;
+              }
+              .studio-photo {
+                width: calc(100% - 24px);
+              }
+              .site-footer {
+                margin: 1rem 12px 2rem;
+              }
+              .social {
+                gap: 0.6rem;
+              }
+              .social a {
+                width: 48px;
+                height: 48px;
+              }
+            }
           `}
         </style>
       </div>

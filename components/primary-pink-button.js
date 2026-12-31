@@ -7,7 +7,7 @@ const PrimaryPinkButton = (props) => {
     <>
       <div className="container">
         <a
-          href="mailto:helpme@ifixyourmix.com?subject=I Love Your Music Alex Plays"
+          href="mailto:music@ifixyourmix.com?subject=I Love Your Music Alex Plays"
           className="link button buttonSmall"
         >
           {props.button}
