@@ -18,8 +18,8 @@ const Home = () => {
           <title>Alex Plays | Composer, Producer &amp; Performer</title>
           <meta name="description" content="Alex Plays is a composer, producer and performer blending EDM, rock, jazz, world and orchestral music. Listen on Spotify, SoundCloud and YouTube." />
           <link rel="canonical" href="https://alexplays.com/" />
-          <link rel="icon" href="/favicon.ico" />
-          <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+          <link rel="icon" href="/favicon.ico?v=2" sizes="any" />
+          <link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2" />
           <meta property="og:type" content="website" />
           <meta property="og:url" content="https://alexplays.com/" />
           <meta property="og:title" content="Alex Plays | Composer, Producer &amp; Performer" />
