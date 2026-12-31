@@ -27,7 +27,7 @@ const Home = () => {
           <meta property="og:image" content="https://alexplays.com/og-image.jpg" />
           <script
             type="application/ld+json"
-            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Person", "name": "Alex Plays", "url": "https://alexplays.com/", "image": "https://alexplays.com/og-image.jpg", "description": "Alex Plays is a composer, producer and performer blending EDM, rock, jazz, world and orchestral music. Listen on Spotify, SoundCloud and YouTube.", "jobTitle": ["Composer", "Music Producer", "Performer"], "sameAs": ["https://open.spotify.com/artist/3bbvoH6UFHGGbKyhleKNCG", "https://music.apple.com/us/artist/alex-plays/290098984", "https://soundcloud.com/alexplays", "https://www.instagram.com/alexplaysmusic/", "https://twitter.com/alexplaysmusic"]}) }}
+            dangerouslySetInnerHTML={{ __html: JSON.stringify({"@context": "https://schema.org", "@type": "Person", "name": "Alex Plays", "url": "https://alexplays.com/", "image": "https://alexplays.com/og-image.jpg", "description": "Alex Plays is a composer, producer and performer blending EDM, rock, jazz, world and orchestral music. Listen on Spotify, SoundCloud and YouTube.", "jobTitle": ["Composer", "Music Producer", "Performer"], "sameAs": ["https://open.spotify.com/artist/3bbvoH6UFHGGbKyhleKNCG", "https://music.apple.com/us/artist/alex-plays/290098984", "https://soundcloud.com/alexplays", "https://www.instagram.com/alexplaysmusic/", "https://x.com/alexplaysmusic"]}) }}
           />
         </Head>
         <Header></Header>
@@ -168,103 +168,27 @@ const Home = () => {
                 className="studio-photo"
                 loading="lazy"
               />
-              <section className="testimonials">
-                <img
-                  alt="image"
-                  src="/playground_assets/bottom.svg"
-                  className="bottom-wave-image"
-                  style={{ marginLeft: -55555 }}
-                ></img>
-                <img
-                  alt="image"
-                  src="/playground_assets/waves-white.svg"
-                  className="image06"
-                />
-                <img
-                  alt="image"
-                  src="/playground_assets/top.svg"
-                  className="top-wave-image"
-                />
-                <div className="container13">
-                  <div className="container14">
-                    <div className="container15">
-                      <h2 className="text13 headingOne">Find Your Music</h2>
-                      <p className="text14 lead">
-                        <span className="text15"></span>
-                      </p>
-                    </div>
-                  </div>
-                  <div className="logos">
-                    <div className="container16">
-                      <div className="container17"></div>
-                      <div className="container18">
-                        <a
-                          href="https://open.spotify.com/artist/3bbvoH6UFHGGbKyhleKNCG?si=awpvCgNxR8mS6MFE_lftdw"
-                          target="_blank"
-                          rel="noreferrer noopener"
-                          className="link1"
-                        >
-                          <div className="container19">
-                            <img
-                              alt="image"
-                              src="/playground_assets/287645_spotify_icon-1200w.png"
-                              className="image07"
-                            />
-                          </div>
-                        </a>
-                        <a
-                          href="https://music.apple.com/us/artist/alex-plays/290098984"
-                          target="_blank"
-                          rel="noreferrer noopener"
-                          className="link1"
-                        >
-                          <div className="container20">
-                            <img
-                              alt="image"
-                              src="/playground_assets/logo-apple.svg"
-                              className="image08"
-                            />
-                          </div>
-                        </a>
-                        <a
-                          href="https://www.instagram.com/alexplaysmusic/"
-                          target="_blank"
-                          rel="noreferrer noopener"
-                          className="link1"
-                        >
-                          <div className="container21">
-                            <img
-                              alt="image"
-                              src="/playground_assets/pngegg-2-1200w.png"
-                              className="image09"
-                            />
-                          </div>
-                        </a>
-                        <a
-                          href="https://soundcloud.com/alexplays"
-                          target="_blank"
-                          rel="noreferrer noopener"
-                          className="link1"
-                        >
-                          <div className="container22"></div>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                </div>
-              </section>
-              <section className="contaier">
-                <div style={{ width: "100%", padding: "0" }}>
-                  <a
-                    href="https://twitter.com/alexplaysmusic"
-                    target="_blank"
-                    rel="noreferrer noopener"
-                    style={{ display: "block", textAlign: "center" }}
-                  >
-                    Follow Alex Plays on X
+              <footer className="site-footer">
+                <h2 className="headingOne">Find Your Music</h2>
+                <p>Alex Plays. Music for you.</p>
+                <div className="social">
+                  <a href="https://open.spotify.com/artist/3bbvoH6UFHGGbKyhleKNCG" target="_blank" rel="noreferrer noopener" aria-label="Alex Plays on Spotify">
+                    <img src="/playground_assets/287645_spotify_icon-1200w.png" alt="" />
+                  </a>
+                  <a href="https://music.apple.com/us/artist/alex-plays/290098984" target="_blank" rel="noreferrer noopener" aria-label="Alex Plays on Apple Music">
+                    <img src="/playground_assets/logo-apple.svg" alt="" />
+                  </a>
+                  <a href="https://www.instagram.com/alexplaysmusic/" target="_blank" rel="noreferrer noopener" aria-label="Alex Plays on Instagram">
+                    <img src="/playground_assets/pngegg-2-1200w.png" alt="" />
+                  </a>
+                  <a href="https://soundcloud.com/alexplays" target="_blank" rel="noreferrer noopener" aria-label="Alex Plays on SoundCloud">
+                    <img src="/icons/soundcloud.svg" alt="" />
+                  </a>
+                  <a href="https://x.com/alexplaysmusic" target="_blank" rel="noreferrer noopener" aria-label="Alex Plays on X">
+                    <img src="/icons/x.svg" alt="" />
                   </a>
                 </div>
-              </section>
+              </footer>
               {/* <Footer></Footer> */}
             </div>
           </div>
@@ -510,6 +434,46 @@ const Home = () => {
               margin-left: -1.5rem;
               border-radius: var(--dl-radius-radius-radius75);
               margin-bottom: var(--dl-space-space-tripleunit);
+            }
+            .site-footer {
+              align-self: stretch;
+              margin: 1rem 5% 2rem;
+              padding: 3.5rem 1.5rem;
+              border-radius: 24px;
+              background: linear-gradient(120deg, #ff0080, #7928ca);
+              text-align: center;
+              color: #fff;
+            }
+            .site-footer h2 {
+              color: #fff;
+              font-size: clamp(1.6rem, 4vw, 2.2rem);
+              margin-bottom: 0.25rem;
+            }
+            .social {
+              display: flex;
+              flex-wrap: wrap;
+              justify-content: center;
+              gap: 1rem;
+              margin-top: 1.75rem;
+            }
+            .social a {
+              width: 52px;
+              height: 52px;
+              border-radius: 50%;
+              background: #fff;
+              display: flex;
+              align-items: center;
+              justify-content: center;
+              transition: transform 0.2s;
+            }
+            .social a:hover,
+            .social a:focus-visible {
+              transform: translateY(-3px);
+            }
+            .social img {
+              width: 24px;
+              height: 24px;
+              object-fit: contain;
             }
             .journey {
               margin-bottom: clamp(3rem, 8vw, 5rem);
