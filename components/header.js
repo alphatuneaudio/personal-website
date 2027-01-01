@@ -13,10 +13,10 @@ const Header = () => {
             <div className="menu">
               <a href="/#about" className="link1 large">About</a>
               <span className="text large">
-                <a href="/#music">Music</a>
+                <a href="/#media">Video</a>
               </span>
               <span className="text1 large">
-              <a href="/#media">Media</a></span>
+              <a href="/#music">Media</a></span>
             </div>
                </div>
         </nav>
