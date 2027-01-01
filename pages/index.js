@@ -1117,6 +1117,44 @@ const Home = () => {
                 padding-right: 12px;
               }
             }
+            @media (max-width: 767px) {
+              .cover {
+                box-sizing: border-box;
+                padding: 0 12px;
+              }
+              .cover :global(img) {
+                border-radius: 12px;
+              }
+            }
+            #bio,
+            #media,
+            :global(#music) {
+              scroll-margin-top: 96px;
+            }
+            .container07 {
+              padding-top: 24px;
+              padding-bottom: 0;
+            }
+            .journey {
+              margin-bottom: 4rem;
+            }
+            :global(section#music) {
+              box-sizing: border-box;
+              max-width: none !important;
+              width: calc((min(100%, 1320px) - 96px) * 0.9);
+              padding-left: 0 !important;
+              padding-right: 0 !important;
+            }
+            @media (max-width: 991px) {
+              :global(section#music) {
+                width: calc((100% - 64px) * 0.9);
+              }
+            }
+            @media (max-width: 767px) {
+              :global(section#music) {
+                width: calc(100% - 24px);
+              }
+            }
           `}
         </style>
       </div>
