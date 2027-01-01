@@ -16,7 +16,7 @@ const Header = () => {
                 <a href="/#media">Video</a>
               </span>
               <span className="text1 large">
-              <a href="/#music">Media</a></span>
+              <a href="/#music">Music</a></span>
             </div>
                </div>
         </nav>
