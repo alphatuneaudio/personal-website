@@ -11,14 +11,12 @@ const Header = () => {
               <a className="link">AlexPlays.com</a>
             </Link>
             <div className="menu">
-              <Link href="/" legacyBehavior>
-                <a className="link1 large">About</a>
-              </Link>
+              <a href="/#about" className="link1 large">About</a>
               <span className="text large">
-                <a href="#music">Music</a>
+                <a href="/#music">Music</a>
               </span>
               <span className="text1 large">
-              <a href="#media">Media</a></span>
+              <a href="/#media">Media</a></span>
             </div>
                </div>
         </nav>

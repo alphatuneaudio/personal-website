@@ -2,8 +2,9 @@ const frame = { width: "100%", border: 0, borderRadius: 12, display: "block" };
 
 export default function MusicSection() {
   return (
-    <section id="music" style={{ maxWidth: 900, margin: "0 auto", padding: "40px 16px", display: "grid", gap: 32 }}>
+    <section className="music-section" style={{ maxWidth: 900, margin: "0 auto", padding: "40px 16px", display: "grid", gap: 32 }}>
       <iframe
+        id="media"
         title="Alex Plays on YouTube"
         style={{ ...frame, aspectRatio: "16 / 9" }}
         loading="lazy"
@@ -12,6 +13,7 @@ export default function MusicSection() {
         src="https://www.youtube.com/embed/rX0Vu-eVEvc"
       />
       <iframe
+        id="music"
         title="Alex Plays album on Spotify"
         height="352"
         style={frame}

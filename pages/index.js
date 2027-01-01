@@ -111,7 +111,7 @@ const Home = () => {
         <div className="cover">
           <CoverPhoto />
         </div>
-        <div style={{ width: "100%" }} name="media" id="media">
+        <div style={{ width: "100%" }} >
           <MusicSection />
         </div>
         <section className="container07">
@@ -139,7 +139,7 @@ const Home = () => {
                 </p>
               </div>
 
-              <div className="container12">
+              <div id="about" className="container12">
                 <h3 className="headingTwo">
                   <span className="text08"> Who is Alex Plays?</span>
                 </h3>
@@ -1127,7 +1127,8 @@ const Home = () => {
               }
             }
             #bio,
-            #media,
+            #about,
+            :global(#media),
             :global(#music) {
               scroll-margin-top: 96px;
             }
@@ -1138,7 +1139,7 @@ const Home = () => {
             .journey {
               margin-bottom: 4rem;
             }
-            :global(section#music) {
+            :global(section.music-section) {
               box-sizing: border-box;
               max-width: none !important;
               width: calc((min(100%, 1320px) - 96px) * 0.9);
@@ -1146,12 +1147,12 @@ const Home = () => {
               padding-right: 0 !important;
             }
             @media (max-width: 991px) {
-              :global(section#music) {
+              :global(section.music-section) {
                 width: calc((100% - 64px) * 0.9);
               }
             }
             @media (max-width: 767px) {
-              :global(section#music) {
+              :global(section.music-section) {
                 width: calc(100% - 24px);
               }
             }
