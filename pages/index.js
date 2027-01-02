@@ -1353,6 +1353,45 @@ const Home = () => {
                 height: 24px !important;
               }
             }
+            @media (min-width: 992px) {
+              .container07 {
+                box-sizing: border-box;
+                width: 100%;
+                max-width: 1848px;
+                padding-left: 24px;
+                padding-right: 24px;
+              }
+              .container09 {
+                width: 100%;
+                margin-left: 0;
+                margin-right: 0;
+              }
+              .container11 {
+                width: 100%;
+              }
+              .container12 {
+                width: 100%;
+              }
+              .container12 p,
+              .container12 .text10 {
+                font-size: clamp(1rem, 1.15vw, 1.35rem);
+                line-height: 1.8;
+              }
+              .studio-photo {
+                width: 100%;
+              }
+              .site-footer {
+                margin-left: 0;
+                margin-right: 0;
+              }
+              :global(section.music-section) {
+                width: calc(min(100% - 48px, 1800px)) !important;
+              }
+              :global(#media) {
+                max-width: calc((100vh - 120px) * 16 / 9);
+                justify-self: center;
+              }
+            }
           `}
         </style>
       </div>
