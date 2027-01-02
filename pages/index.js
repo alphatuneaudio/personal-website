@@ -1296,6 +1296,63 @@ const Home = () => {
                 font-size: 36px !important;
               }
             }
+            @media (min-width: 992px) {
+              :global(.hero .card.mobile-first-div) {
+                container-type: inline-size;
+              }
+              :global(.hero .card h1:first-of-type) {
+                font-size: min(17.2cqw, 13vh) !important;
+                line-height: 1.25;
+                white-space: nowrap;
+              }
+              :global(.hero .card h1:nth-of-type(2)) {
+                font-size: min(12.43cqw, 9.39vh) !important;
+                white-space: nowrap;
+              }
+              .container04 {
+                flex-direction: row !important;
+                flex-wrap: nowrap !important;
+                align-items: center !important;
+                justify-content: center !important;
+                gap: 3cqw;
+                width: 100% !important;
+                margin-top: 4vh;
+              }
+              .container04 br {
+                display: none;
+              }
+              .container04 img {
+                margin: 0 !important;
+                min-width: 0;
+                width: auto !important;
+              }
+              .container04 img:nth-of-type(1) {
+                height: min(28cqw, 22vh) !important;
+              }
+              .container04 img:nth-of-type(2) {
+                height: min(17cqw, 13.4vh) !important;
+              }
+              .container04 img:nth-of-type(3) {
+                height: min(9.6cqw, 7.5vh) !important;
+              }
+            }
+            @media (max-width: 767px) {
+              .container04 {
+                width: 250px !important;
+                align-self: center;
+                justify-content: center !important;
+                gap: 8px;
+              }
+              .container04 img:nth-of-type(1) {
+                height: 72px !important;
+              }
+              .container04 img:nth-of-type(2) {
+                height: 43px !important;
+              }
+              .container04 img:nth-of-type(3) {
+                height: 24px !important;
+              }
+            }
           `}
         </style>
       </div>
