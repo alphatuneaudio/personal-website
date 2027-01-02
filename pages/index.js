@@ -1156,6 +1156,52 @@ const Home = () => {
                 width: calc(100% - 24px);
               }
             }
+            @media (max-width: 767px) {
+              .hero,
+              .container01 {
+                height: auto !important;
+                min-height: 0 !important;
+              }
+              .hero {
+                padding-top: 96px !important;
+                padding-bottom: 16px !important;
+              }
+              .container01 {
+                margin: 0 !important;
+                padding-top: 0 !important;
+                padding-bottom: 0 !important;
+              }
+              :global(.hero .card.mobile-first-div) {
+                margin-top: 0 !important;
+                margin-bottom: 0 !important;
+              }
+              .hero {
+                padding-bottom: 24px !important;
+              }
+              .container04 {
+                flex-direction: row !important;
+                flex-wrap: nowrap !important;
+                gap: 12px;
+                width: 100%;
+              }
+              .container04 br {
+                display: none;
+              }
+              .container04 img {
+                margin: 0 !important;
+                min-width: 0;
+                width: auto !important;
+              }
+              .container04 img:nth-of-type(1) {
+                height: 100px !important;
+              }
+              .container04 img:nth-of-type(2) {
+                height: 60px !important;
+              }
+              .container04 img:nth-of-type(3) {
+                height: 34px !important;
+              }
+            }
           `}
         </style>
       </div>
