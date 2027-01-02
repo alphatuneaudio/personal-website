@@ -1232,6 +1232,23 @@ const Home = () => {
                 border-radius: 16px;
               }
             }
+            @media (min-width: 992px) {
+              .container01 {
+                height: max(calc(100vh - 120px), 580px);
+              }
+              :global(.hero .card.mobile-first-div) {
+                box-sizing: border-box;
+                width: calc((100% - 24px) * 0.382);
+                height: max(calc(100vh - 120px), 580px) !important;
+                flex-shrink: 0;
+                padding: 24px;
+                justify-content: center;
+                overflow: hidden;
+              }
+              .cover {
+                width: calc((min(100% - 48px, 1272px) - 24px) * 0.618);
+              }
+            }
           `}
         </style>
       </div>
