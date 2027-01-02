@@ -30,15 +30,6 @@ export default function MusicSection() {
         src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/users/3525754&auto_play=false&show_comments=true&visual=false"
       />
       <iframe
-        title="Alex Plays third album on Spotify"
-        height="352"
-        style={frame}
-        loading="lazy"
-        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
-        allowFullScreen
-        src="https://open.spotify.com/embed/album/23XwTcGFIKMV1nr2O3bChG?utm_source=generator"
-      />
-      <iframe
         title="Alex Plays second album on Spotify"
         height="352"
         style={frame}
@@ -46,6 +37,15 @@ export default function MusicSection() {
         allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
         allowFullScreen
         src="https://open.spotify.com/embed/album/6qr6z7E1oXyRRgYf5v9Zz3?utm_source=generator"
+      />
+      <iframe
+        title="Alex Plays third album on Spotify"
+        height="352"
+        style={frame}
+        loading="lazy"
+        allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture"
+        allowFullScreen
+        src="https://open.spotify.com/embed/album/23XwTcGFIKMV1nr2O3bChG?utm_source=generator"
       />
     </section>
   );
