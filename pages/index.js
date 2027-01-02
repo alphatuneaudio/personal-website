@@ -1202,6 +1202,36 @@ const Home = () => {
                 height: 34px !important;
               }
             }
+            @media (min-width: 992px) {
+              .hero {
+                box-sizing: border-box;
+                height: auto;
+                min-height: 100vh;
+                padding-top: 96px;
+                padding-bottom: 24px;
+              }
+              .container01 {
+                height: auto;
+                min-height: max(calc(100vh - 120px), 580px);
+                margin-top: 0;
+                margin-bottom: 0;
+              }
+              :global(.hero .card.mobile-first-div) {
+                margin-top: 0;
+                margin-bottom: 0;
+              }
+              .cover {
+                top: 96px;
+                right: max(24px, calc((100% - 1272px) / 2));
+                width: calc(min(50%, 636px) - 16px);
+                height: max(calc(100vh - 120px), 580px);
+              }
+              .cover :global(img) {
+                height: 100% !important;
+                object-fit: cover;
+                border-radius: 16px;
+              }
+            }
           `}
         </style>
       </div>
