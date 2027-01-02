@@ -1249,6 +1249,53 @@ const Home = () => {
                 width: calc((min(100% - 48px, 1272px) - 24px) * 0.618);
               }
             }
+            @media (min-width: 992px) {
+              .hero,
+              .container01 {
+                max-width: 1848px;
+              }
+              .cover {
+                right: max(24px, calc((100% - 1800px) / 2));
+                width: calc((min(100% - 48px, 1800px) - 24px) * 0.618);
+              }
+              :global(.hero .card.mobile-first-div) {
+                align-items: center;
+                text-align: center;
+              }
+              :global(.hero .card h1) {
+                font-size: clamp(2.5rem, min(4.2vw, 7.5vh), 5.5rem) !important;
+                line-height: 1.2;
+                text-align: center;
+                margin: 0;
+              }
+              :global(.hero .card .button) {
+                font-size: clamp(0.85rem, min(1.1vw, 2vh), 1.25rem) !important;
+                padding: 1em 2em !important;
+                white-space: nowrap;
+              }
+              .container02 {
+                margin: 3vh 0;
+              }
+              .container04 img:nth-of-type(1) {
+                height: min(13vw, 21vh) !important;
+              }
+              .container04 img:nth-of-type(2) {
+                height: min(7vw, 12vh) !important;
+              }
+              .container04 img:nth-of-type(3) {
+                height: min(4.2vw, 7.5vh) !important;
+              }
+            }
+            @media (max-width: 767px) {
+              :global(.hero .card h1:first-of-type) {
+                font-size: 49.8px !important;
+                line-height: 1.3 !important;
+                padding-bottom: 2px;
+              }
+              :global(.hero .card h1:nth-of-type(2)) {
+                font-size: 36px !important;
+              }
+            }
           `}
         </style>
       </div>

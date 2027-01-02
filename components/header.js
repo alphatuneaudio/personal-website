@@ -164,6 +164,19 @@ const Header = () => {
               box-sizing: border-box;
             }
           }
+          @media (min-width: 992px) {
+            .header {
+              max-width: 1848px;
+            }
+            .nav {
+              max-width: 1800px;
+              box-sizing: border-box;
+              padding-right: 32px;
+            }
+            .menu a {
+              font-size: 1.15rem;
+            }
+          }
         `}
       </style>
     </>
